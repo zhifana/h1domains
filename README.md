@@ -2,7 +2,7 @@
 hackerone "in-scope" domains
 
 `python3 hackerone.py`
-## Domains with Bounties (Last Updated Thu Dec 10 20:11:09 UTC 2026)
+## Domains with Bounties (Last Updated Fri Dec 11 10:09:44 UTC 2026)
 ```
 m1.corporatetools.com
 api.epik.com
